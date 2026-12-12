@@ -1,0 +1,102 @@
+
+:root {
+  --ink: #1b1b1b;
+  --muted: #5c5c5c;
+  --paper: #fffdf7;
+  --accent: #8a3b00;
+  --on-accent: #ffffff;
+  --focus: #0b57d0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+header, footer {
+  background: var(--ink);
+  color: var(--on-accent);
+  padding: 18px 5%;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: var(--on-accent);
+  text-decoration: none;
+}
+
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 15px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background: var(--accent);
+  color: var(--on-accent);
+  cursor: pointer;
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+button:disabled {
+  background: #777;
+  cursor: not-allowed;
+}
+
+input {
+  padding: 8px;
+  width: 80px;
+}
+
+#status {
+  font-weight: bold;
+  color: #145c2e;
+}
+
+footer {
+  text-align: center;
+}

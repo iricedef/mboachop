@@ -1,0 +1,7 @@
+node_modules
+dist
+coverage
+*.log
+
+.git_sha256_backup/
+init/
